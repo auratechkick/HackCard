@@ -46,6 +46,12 @@ Use **`Wire1`** and **`SPI1`** in sketches — default `Wire` / `SPI` do not rea
 
 ---
 
+## 3D model
+
+PCB STEP file for enclosure design: [HackCard_RP2350.step](https://github.com/auratechkick/HackCard/raw/main/hardware/HackCard_RP2350/HackCard_RP2350.step) · [both boards](https://github.com/auratechkick/HackCard/tree/main/hardware)
+
+---
+
 ## Related docs
 
 - [What's on the board](../getting-started/whats-included.md)

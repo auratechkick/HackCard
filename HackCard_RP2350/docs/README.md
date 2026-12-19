@@ -19,6 +19,7 @@ Pick a path below — from first upload to custom sketches and factory test.
 | Board package, tools menu, first `help` | [getting-started.md](getting-started.md) |
 | Tools menu (duplicate beside sketch) | [../HackCard_RP2350/docs/ARDUINO_SETUP.md](../HackCard_RP2350/docs/ARDUINO_SETUP.md) |
 | Pin map, buses, no Wi‑Fi/BLE | [hardware.md](hardware.md) |
+| PCB 3D model (STEP) | [../../hardware/HackCard_RP2350/HackCard_RP2350.step](../../hardware/HackCard_RP2350/HackCard_RP2350.step) · [hardware folder](../../hardware/README.md) |
 | Serial lab, config headers, vs ESP32 | [architecture.md](architecture.md) |
 | Custom sketches & `#include <HackCardRP2350.h>` | [CUSTOM_DEVELOPMENT.md](CUSTOM_DEVELOPMENT.md) |
 | Example catalog (41 sketches, including factory reset) | [../library/HackCard_RP2350/EXAMPLES.md](../library/HackCard_RP2350/EXAMPLES.md) |

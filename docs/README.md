@@ -31,3 +31,5 @@ CI: `.github/workflows/build-user-guides.yml` rebuilds both on push to either `u
 Gallery PNGs for the root README — regenerate from `HackCard_ESP32/hackcard-web-ui/www/github-preview/`.
 
 In-repo markdown: **[HackCard_ESP32/docs](../HackCard_ESP32/docs/README.md)** · **[HackCard_RP2350/docs](../HackCard_RP2350/docs/README.md)**.
+
+PCB STEP models: **[../hardware/README.md](../hardware/README.md)**.

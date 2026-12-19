@@ -13,6 +13,10 @@ Board: **HackCard ESP32-S3** (ESP32-S3FH4R2) — see [`board_config.h`](../HackC
 
 Arduino library pin defines: [`HackCard_Pins.h`](../HackCard_ESP32/library/HackCard/src/HackCard_Pins.h).
 
+## 3D model
+
+PCB STEP file: [`../../hardware/HackCard_ESP32/HackCard_ESP32.step`](../../hardware/HackCard_ESP32/HackCard_ESP32.step) ([download](https://github.com/auratechkick/HackCard/raw/main/hardware/HackCard_ESP32/HackCard_ESP32.step)). Both boards: [`../../hardware/README.md`](../../hardware/README.md).
+
 ## Power
 
 Use a **data-capable USB-C** cable. Labs with Wi-Fi promiscuous mode + RGB draw more current — powered USB port or hub recommended.

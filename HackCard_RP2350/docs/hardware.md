@@ -19,6 +19,10 @@ Verified by the production-test sketch in `sketches/HackCard_Production_Test` (f
 
 `Wire` and `SPI` (I2C0 / SPI0) do not reach these connectors. Use `Wire1` and `SPI1`.
 
+## 3D model
+
+PCB STEP file: [`../../hardware/HackCard_RP2350/HackCard_RP2350.step`](../../hardware/HackCard_RP2350/HackCard_RP2350.step) ([download](https://github.com/auratechkick/HackCard/raw/main/hardware/HackCard_RP2350/HackCard_RP2350.step)). Both boards: [`../../hardware/README.md`](../../hardware/README.md).
+
 ## Not on this board
 
 - Wi-Fi

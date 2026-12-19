@@ -21,6 +21,7 @@ This MCU has **no Wi-Fi and no BLE**. There is no Lab Console web UI — you use
 |----------|------------|
 | **First flash** | [RP2350 user guide (MkDocs)](https://auratechkick.github.io/HackCard/rp2350/) · [docs/getting-started.md](docs/getting-started.md) |
 | **Pin map & limits** | [docs/hardware.md](docs/hardware.md) |
+| **PCB 3D model (STEP)** | [../hardware/HackCard_RP2350/HackCard_RP2350.step](../hardware/HackCard_RP2350/HackCard_RP2350.step) · [hardware folder](../hardware/README.md) |
 | **How firmware is organized** | [docs/architecture.md](docs/architecture.md) |
 | **Write your own sketch** | [library/HackCard_RP2350/EXAMPLES.md](library/HackCard_RP2350/EXAMPLES.md) |
 | **Factory / QC** | [sketches/HackCard_Production_Test/](sketches/HackCard_Production_Test/) |
@@ -38,7 +39,8 @@ HackCard_RP2350/
 ├── HackCard_RP2350/          ← serial lab firmware (.ino + config + SerialLab)
 ├── library/HackCard_RP2350/  ← Arduino library + 41 examples
 ├── sketches/                 ← production test (hardware QC)
-└── scripts/install-library.ps1
+├── scripts/install-library.ps1
+└── ../hardware/HackCard_RP2350/HackCard_RP2350.step  ← PCB 3D model (repo root)
 ```
 
 ---

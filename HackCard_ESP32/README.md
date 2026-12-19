@@ -21,6 +21,7 @@
 | **I flash firmware / develop** | [Arduino setup](HackCard_ESP32/docs/ARDUINO_SETUP.md) · [Architecture](docs/architecture.md) |
 | **I write my own sketches** | [Examples index](HackCard_ESP32/library/HackCard/EXAMPLES.md) · [Custom development](HackCard_ESP32/docs/CUSTOM_DEVELOPMENT.md) |
 | **I automate the device** | [API overview](docs/api-overview.md) |
+| **PCB 3D model (STEP)** | [../hardware/HackCard_ESP32/HackCard_ESP32.step](../hardware/HackCard_ESP32/HackCard_ESP32.step) · [hardware folder](../hardware/README.md) |
 | **HackCard RP2350 (USB serial lab)** | [HackCard_RP2350/docs/README.md](../HackCard_RP2350/docs/README.md) |
 
 ---
@@ -59,7 +60,8 @@
 ├── HackCard_ESP32/           ← firmware sketch + src + config
 │   ├── library/HackCard/     ← Arduino library + examples/
 │   └── docs/                 ← setup, storage, serial, backer guide
-└── hackcard-web-ui/www/      ← Lab Console source (sync → firmware)
+├── hackcard-web-ui/www/      ← Lab Console source (sync → firmware)
+└── ../hardware/HackCard_ESP32/HackCard_ESP32.step  ← PCB 3D model (repo root)
 ```
 
 ---

@@ -24,6 +24,7 @@ Welcome. Pick a path below — from first power-on to firmware and API developme
 | Flash vs SD storage | [STORAGE.md](../HackCard_ESP32/docs/STORAGE.md) |
 | Wi-Fi not visible / 5 GHz phones | [WIFI_TROUBLESHOOTING.md](../HackCard_ESP32/docs/WIFI_TROUBLESHOOTING.md) |
 | Pin map & peripherals | [hardware.md](hardware.md) |
+| PCB 3D model (STEP) | [../../hardware/HackCard_ESP32/HackCard_ESP32.step](../../hardware/HackCard_ESP32/HackCard_ESP32.step) · [hardware folder](../../hardware/README.md) |
 | Serial Monitor & web Terminal | [SERIAL_AND_LOGGING.md](../HackCard_ESP32/docs/SERIAL_AND_LOGGING.md) |
 | Authorized use & lab safety | [ethics-and-authorized-use.md](ethics-and-authorized-use.md) |
 

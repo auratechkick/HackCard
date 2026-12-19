@@ -42,6 +42,12 @@ Use a **data-capable USB-C** cable. Wi-Fi lab + RGB can draw significant current
 
 ---
 
+## 3D model
+
+PCB STEP file for enclosure design: [HackCard_ESP32.step](https://github.com/auratechkick/HackCard/raw/main/hardware/HackCard_ESP32/HackCard_ESP32.step) · [both boards](https://github.com/auratechkick/HackCard/tree/main/hardware)
+
+---
+
 ## Related docs
 
 - [What's on the board](../getting-started/whats-included.md)

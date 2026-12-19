@@ -12,6 +12,7 @@
 [![RP2350 user guide](https://img.shields.io/badge/RP2350%20user%20guide-MkDocs-a78bfa?style=for-the-badge)](https://auratechkick.github.io/HackCard/rp2350/)
 [![Documentation](https://img.shields.io/badge/Repo%20docs-markdown-0ea5e9?style=for-the-badge)](HackCard_ESP32/docs/README.md)
 [![Web gallery](https://img.shields.io/badge/Web%20gallery-GitHub%20Pages-6366f1?style=for-the-badge)](https://auratechkick.github.io/HackCard/)
+[![3D models](https://img.shields.io/badge/PCB%203D%20models-STEP-f59e0b?style=for-the-badge)](hardware/)
 
 <br>
 
@@ -46,6 +47,7 @@ On **RP2350**, there is **no radio** and **no web UI**. You use **USB serial** (
 |---|----------------|------------|
 | **Start here** | [HackCard_ESP32/README.md](HackCard_ESP32/README.md) | [HackCard_RP2350/README.md](HackCard_RP2350/README.md) |
 | **Docs hub** | [docs/README.md](HackCard_ESP32/docs/README.md) | [docs/README.md](HackCard_RP2350/docs/README.md) |
+| **PCB 3D model** | [HackCard_ESP32.step](hardware/HackCard_ESP32/HackCard_ESP32.step) | [HackCard_RP2350.step](hardware/HackCard_RP2350/HackCard_RP2350.step) |
 | **Interface** | Browser + optional Serial | Serial **115200** only |
 | **Examples** | **72** sketches | **40** sketches |
 | **Wi-Fi / BLE labs** | Yes | No (not on chip) |
@@ -155,11 +157,27 @@ Details: [RP2350 architecture](HackCard_RP2350/docs/architecture.md).
 
 ---
 
+## PCB 3D models (STEP)
+
+Mechanical CAD for enclosure and fixture design. Both files live in [`hardware/`](hardware/README.md).
+
+| Board | File | Direct download |
+|-------|------|-----------------|
+| **ESP32-S3** | [`hardware/HackCard_ESP32/HackCard_ESP32.step`](hardware/HackCard_ESP32/HackCard_ESP32.step) | [Download](https://github.com/auratechkick/HackCard/raw/main/hardware/HackCard_ESP32/HackCard_ESP32.step) |
+| **RP2350** | [`hardware/HackCard_RP2350/HackCard_RP2350.step`](hardware/HackCard_RP2350/HackCard_RP2350.step) | [Download](https://github.com/auratechkick/HackCard/raw/main/hardware/HackCard_RP2350/HackCard_RP2350.step) |
+
+Open in FreeCAD, Fusion 360, SolidWorks, or KiCad. Pin maps: [ESP32](https://auratechkick.github.io/HackCard/esp32/hardware/pin-mapping/) · [RP2350](https://auratechkick.github.io/HackCard/rp2350/hardware/pin-mapping/).
+
+---
+
 ## Project structure
 
 ```
 HackCard/
 ├── README.md                 ← you are here
+├── hardware/                 ← PCB STEP models (ESP32 + RP2350)
+│   ├── HackCard_ESP32/HackCard_ESP32.step
+│   └── HackCard_RP2350/HackCard_RP2350.step
 ├── docs/                     ← GitHub Pages (gallery + MkDocs builds)
 │   ├── index.html            ← landing + links to both guides
 │   ├── esp32/                ← built ESP32 MkDocs user guide
@@ -184,6 +202,7 @@ HackCard/
 | New ESP32 owner | [ESP32 user guide (MkDocs)](https://auratechkick.github.io/HackCard/esp32/) · [getting-started.md](HackCard_ESP32/docs/getting-started.md) |
 | New RP2350 owner | [RP2350 user guide (MkDocs)](https://auratechkick.github.io/HackCard/rp2350/) · [getting-started.md](HackCard_RP2350/docs/getting-started.md) |
 | Lab Console only | [User guide](HackCard_ESP32/docs/lab-console-user-guide.md) |
+| PCB 3D models (STEP) | [hardware/README.md](hardware/README.md) |
 | Custom sketches (ESP32) | [Custom development](HackCard_ESP32/HackCard_ESP32/docs/CUSTOM_DEVELOPMENT.md) |
 | Custom sketches (RP2350) | [Custom development](HackCard_RP2350/docs/CUSTOM_DEVELOPMENT.md) |
 | REST / automation | [API overview](HackCard_ESP32/docs/api-overview.md) |
