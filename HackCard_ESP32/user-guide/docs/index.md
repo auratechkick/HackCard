@@ -19,23 +19,27 @@ Credit-card sized **ESP32-S3** lab hardware — NFC, Wi-Fi, BLE, USB HID, and a 
 
 </div>
 
+!!! warning "First flash settings"
+    Arduino **Tools → PSRAM → QSPI PSRAM**. This board is ESP32-S3FH4R2 with 2 MB QSPI PSRAM.  
+    NFC pins are already in firmware: SDA **GPIO 8**, SCL **GPIO 18**, IRQ **GPIO 17**, address **0x24**.  
+    Boot loop or PN532 not detected: [Troubleshooting](getting-started/troubleshooting.md).
+
 ---
 
 ## Recommended path (about 30–45 minutes)
 
-<ol class="backer-path" markdown="1">
-
-<li>**[Introduction](getting-started/introduction.md)** — what the board is and is not</li>
-<li>**[What's on the board](getting-started/whats-included.md)** — MCU, NFC, LEDs, SD, USB</li>
-<li>**[Install tools & connect USB](getting-started/first-setup.md)** — Arduino IDE, ESP32 core, libraries</li>
-<li>**[Personalize settings](getting-started/personalize.md)** — name, Wi-Fi AP, Lab PIN</li>
-<li>**[Flash firmware](getting-started/first-program.md)** — upload and Serial Monitor check</li>
-<li>**[Open the Lab Console](getting-started/lab-console.md)** — join Wi-Fi, Business vs Lab mode</li>
-<li>**[Default Wi-Fi & PINs](getting-started/default-credentials.md)** — factory SSID, password, Lab PIN</li>
-<li>**[Arduino examples](getting-started/arduino-examples.md)** — 73 sketches mapped to Lab Console</li>
-<li>**[Write your own sketch](getting-started/write-your-own-sketch.md)** — template and custom apps</li>
-<li>**[Next steps](getting-started/next-steps.md)** — storage, troubleshooting</li>
-
+<ol class="backer-path">
+<li><strong><a href="getting-started/introduction/">Introduction</a></strong> — what the board is and is not</li>
+<li><strong><a href="getting-started/whats-included/">What's on the board</a></strong> — MCU, NFC, LEDs, SD, USB</li>
+<li><strong><a href="getting-started/first-setup/">Install tools &amp; connect USB</a></strong> — Arduino IDE, ESP32 core, libraries</li>
+<li><strong><a href="getting-started/personalize/">Personalize settings</a></strong> — name, Wi-Fi AP, Lab PIN</li>
+<li><strong><a href="getting-started/first-program/">Flash firmware</a></strong> — upload and Serial Monitor check</li>
+<li><strong><a href="getting-started/lab-console/">Open the Lab Console</a></strong> — join Wi-Fi, Business vs Lab mode</li>
+<li><strong><a href="getting-started/default-credentials/">Default Wi-Fi &amp; PINs</a></strong> — factory SSID, password, Lab PIN</li>
+<li><strong><a href="getting-started/arduino-examples/">Arduino examples</a></strong> — 73 sketches mapped to Lab Console</li>
+<li><strong><a href="getting-started/write-your-own-sketch/">Write your own sketch</a></strong> — template and custom apps</li>
+<li><strong><a href="getting-started/next-steps/">Next steps</a></strong> — storage, troubleshooting</li>
+<li><strong><a href="getting-started/troubleshooting/">Troubleshooting</a></strong> — QSPI PSRAM, boot loop, PN532 pins</li>
 </ol>
 
 <div class="image-grid" markdown="1">
@@ -60,9 +64,10 @@ Credit-card sized **ESP32-S3** lab hardware — NFC, Wi-Fi, BLE, USB HID, and a 
 |------|-------|--------|
 | Board | HackCard ESP32-S3 | `HackCard_ESP32/config/board_config.h` |
 | MCU | ESP32-S3FH4R2 | same |
-| Flash / PSRAM | 4 MB / 2 MB OPI | same |
+| Flash / PSRAM | 4 MB Quad / 2 MB QSPI | same |
+| Arduino PSRAM setting | **QSPI PSRAM** | Tools menu |
 | Firmware | **1.0.2** | `FIRMWARE_VERSION` |
-| NFC | PN532 (I2C reader) | same |
+| NFC | PN532 I2C reader — SDA 8, SCL 18, IRQ 17, 0x24 | same |
 | Wi-Fi | **2.4 GHz only** | `user_config.h` |
 | Web UI | Embedded Lab Console | `hackcard-web-ui/www/` → firmware |
 

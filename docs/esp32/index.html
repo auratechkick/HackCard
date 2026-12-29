@@ -694,6 +694,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="getting-started/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -971,20 +999,28 @@
 <div class="nfc-notice">
 <p><strong>NFC:</strong> HackCard has a <strong>PN532 reader</strong>. It reads and writes <strong>external</strong> tags. It does <strong>not</strong> emulate a payment or access card — your phone cannot tap the board as if it were a contactless card.</p>
 </div>
+<div class="admonition warning">
+<p class="admonition-title">First flash settings</p>
+<p>Arduino <strong>Tools → PSRAM → QSPI PSRAM</strong>. This board is ESP32-S3FH4R2 with 2 MB QSPI PSRAM.<br />
+NFC pins are already in firmware: SDA <strong>GPIO 8</strong>, SCL <strong>GPIO 18</strong>, IRQ <strong>GPIO 17</strong>, address <strong>0x24</strong>.<br />
+Boot loop or PN532 not detected: <a href="getting-started/troubleshooting/">Troubleshooting</a>.</p>
+</div>
 <hr />
 <h2 id="recommended-path-about-3045-minutes">Recommended path (about 30–45 minutes)<a class="headerlink" href="#recommended-path-about-3045-minutes" title="Permanent link">&para;</a></h2>
 <ol class="backer-path">
-<li>**[Introduction](getting-started/introduction.md)** — what the board is and is not</li>
-<li>**[What's on the board](getting-started/whats-included.md)** — MCU, NFC, LEDs, SD, USB</li>
-<li>**[Install tools &amp; connect USB](getting-started/first-setup.md)** — Arduino IDE, ESP32 core, libraries</li>
-<li>**[Personalize settings](getting-started/personalize.md)** — name, Wi-Fi AP, Lab PIN</li>
-<li>**[Flash firmware](getting-started/first-program.md)** — upload and Serial Monitor check</li>
-<li>**[Open the Lab Console](getting-started/lab-console.md)** — join Wi-Fi, Business vs Lab mode</li>
-<li>**[Default Wi-Fi &amp; PINs](getting-started/default-credentials.md)** — factory SSID, password, Lab PIN</li>
-<li>**[Arduino examples](getting-started/arduino-examples.md)** — 73 sketches mapped to Lab Console</li>
-<li>**[Write your own sketch](getting-started/write-your-own-sketch.md)** — template and custom apps</li>
-<li>**[Next steps](getting-started/next-steps.md)** — storage, troubleshooting</li>
+<li><strong><a href="getting-started/introduction/">Introduction</a></strong> — what the board is and is not</li>
+<li><strong><a href="getting-started/whats-included/">What's on the board</a></strong> — MCU, NFC, LEDs, SD, USB</li>
+<li><strong><a href="getting-started/first-setup/">Install tools &amp; connect USB</a></strong> — Arduino IDE, ESP32 core, libraries</li>
+<li><strong><a href="getting-started/personalize/">Personalize settings</a></strong> — name, Wi-Fi AP, Lab PIN</li>
+<li><strong><a href="getting-started/first-program/">Flash firmware</a></strong> — upload and Serial Monitor check</li>
+<li><strong><a href="getting-started/lab-console/">Open the Lab Console</a></strong> — join Wi-Fi, Business vs Lab mode</li>
+<li><strong><a href="getting-started/default-credentials/">Default Wi-Fi &amp; PINs</a></strong> — factory SSID, password, Lab PIN</li>
+<li><strong><a href="getting-started/arduino-examples/">Arduino examples</a></strong> — 73 sketches mapped to Lab Console</li>
+<li><strong><a href="getting-started/write-your-own-sketch/">Write your own sketch</a></strong> — template and custom apps</li>
+<li><strong><a href="getting-started/next-steps/">Next steps</a></strong> — storage, troubleshooting</li>
+<li><strong><a href="getting-started/troubleshooting/">Troubleshooting</a></strong> — QSPI PSRAM, boot loop, PN532 pins</li>
 </ol>
+
 <div class="image-grid">
 <figure class="hardware-image">
 <p><img alt="HackCard front" src="assets/hardware/hackcard-front-render.png" /></p>
@@ -1018,8 +1054,13 @@
 </tr>
 <tr>
 <td>Flash / PSRAM</td>
-<td>4 MB / 2 MB OPI</td>
+<td>4 MB Quad / 2 MB QSPI</td>
 <td>same</td>
+</tr>
+<tr>
+<td>Arduino PSRAM setting</td>
+<td><strong>QSPI PSRAM</strong></td>
+<td>Tools menu</td>
 </tr>
 <tr>
 <td>Firmware</td>
@@ -1028,7 +1069,7 @@
 </tr>
 <tr>
 <td>NFC</td>
-<td>PN532 (I2C reader)</td>
+<td>PN532 I2C reader — SDA 8, SCL 18, IRQ 17, 0x24</td>
 <td>same</td>
 </tr>
 <tr>

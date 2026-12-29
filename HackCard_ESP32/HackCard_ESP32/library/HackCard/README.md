@@ -16,7 +16,7 @@ Full product firmware (dashboard + REST API): [`HackCard_ESP32.ino`](../../HackC
 
 1. Copy this folder to `Documents/Arduino/libraries/HackCard` **or** open examples from this repo.
 2. Install **Adafruit NeoPixel**, **Adafruit PN532**, **Adafruit BusIO**.
-3. Board: **ESP32S3 Dev Module** · USB CDC On Boot **Enabled** · **USB-OTG (TinyUSB)** for HID sketches.
+3. Board: **ESP32S3 Dev Module** · USB CDC On Boot **Enabled** · **USB-OTG (TinyUSB)** for HID sketches · Flash **4MB** · PSRAM **QSPI PSRAM**.
 
 ---
 

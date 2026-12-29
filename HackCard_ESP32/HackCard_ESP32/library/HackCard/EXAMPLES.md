@@ -18,6 +18,8 @@ In-repo guide: [`docs/CUSTOM_DEVELOPMENT.md`](../../docs/CUSTOM_DEVELOPMENT.md)
 
 **Rules:** Edit **EDIT ME** at the top of each sketch. Lab sketches that touch RF/tags require the sketch **lab PIN** (default `1234` — change before sharing). Authorized use only.
 
+**Board settings:** ESP32S3 Dev Module · USB CDC On Boot Enabled · Flash 4MB · **PSRAM QSPI PSRAM** · USB-OTG TinyUSB for HID. NFC examples use onboard PN532 I2C **SDA 8 / SCL 18**.
+
 ---
 
 ## Complete web → example map

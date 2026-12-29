@@ -8,8 +8,8 @@ On-board hardware for HackCard ESP32-S3 (from `config/board_config.h` and PCB la
 
 | Component | Detail |
 |-----------|--------|
-| **MCU** | ESP32-S3FH4R2 — 4 MB flash, 2 MB OPI PSRAM |
-| **NFC** | PN532 + PCB antenna (I2C) |
+| **MCU** | ESP32-S3FH4R2 — 4 MB Quad flash, 2 MB QSPI PSRAM |
+| **NFC** | PN532 + PCB antenna (I2C SDA 8, SCL 18, IRQ 17, address 0x24) |
 | **RGB ring** | 12× WS2812 (GPIO 45) |
 | **Wi-Fi status LED** | 1× WS2812 (GPIO 38) |
 | **Buzzer** | Piezo, PWM (GPIO 37) |

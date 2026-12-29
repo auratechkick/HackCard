@@ -740,6 +740,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1114,7 +1142,8 @@
 <p>(From repo root: folder <code>HackCard_ESP32</code>, then inner <code>HackCard_ESP32</code> sketch directory.)</p>
 <hr />
 <h2 id="step-6-board-settings-before-first-upload">Step 6 — Board settings (before first upload)<a class="headerlink" href="#step-6-board-settings-before-first-upload" title="Permanent link">&para;</a></h2>
-<p>In <strong>Tools</strong>, set at minimum:</p>
+<p>HackCard ESP32-S3 is <strong>ESP32-S3FH4R2</strong>: 4 MB Quad flash and 2 MB <strong>QSPI</strong> PSRAM.</p>
+<p>In <strong>Tools</strong>, set:</p>
 <table>
 <thead>
 <tr>
@@ -1136,12 +1165,20 @@
 <td><strong>USB-OTG (TinyUSB)</strong> — required for HID lab</td>
 </tr>
 <tr>
+<td>CPU Frequency</td>
+<td>240MHz</td>
+</tr>
+<tr>
+<td>Flash Mode</td>
+<td>QIO 80MHz</td>
+</tr>
+<tr>
 <td>Flash Size</td>
 <td><strong>4MB (32Mb)</strong></td>
 </tr>
 <tr>
 <td>PSRAM</td>
-<td><strong>OPI PSRAM</strong></td>
+<td><strong>QSPI PSRAM</strong></td>
 </tr>
 <tr>
 <td>Partition Scheme</td>
@@ -1153,7 +1190,13 @@
 </tr>
 </tbody>
 </table>
-<p>Full table: <a href="https://github.com/auratechkick/HackCard/blob/main/HackCard_ESP32/HackCard_ESP32/docs/ARDUINO_SETUP.md">ARDUINO_SETUP.md</a>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Use QSPI PSRAM</p>
+<p><strong>OPI PSRAM</strong> is the wrong type for this chip and commonly causes a boot loop after upload.</p>
+</div>
+<p>NFC is already wired in firmware: SDA <strong>GPIO 8</strong>, SCL <strong>GPIO 18</strong>, IRQ <strong>GPIO 17</strong>, address <strong>0x24</strong>. You do not need to hunt I2C pins.</p>
+<p>Full table: <a href="https://github.com/auratechkick/HackCard/blob/main/HackCard_ESP32/HackCard_ESP32/docs/ARDUINO_SETUP.md">ARDUINO_SETUP.md</a>.<br />
+If boot or NFC fails: <a href="../troubleshooting/">Troubleshooting</a>.</p>
 <hr />
 <h2 id="next-step">Next step<a class="headerlink" href="#next-step" title="Permanent link">&para;</a></h2>
 <p>→ <a href="../personalize/">Personalize settings</a> (recommended before first demo)<br />

@@ -2,6 +2,13 @@
 
 All notable firmware and library releases for HackCard ESP32.
 
+## [docs] — 2026-12-29
+
+### Fixed
+
+- Arduino **PSRAM** setting for ESP32-S3FH4R2 is **QSPI PSRAM** (2 MB Quad SPI). Earlier docs said OPI PSRAM, which can boot-loop this board.
+- Backer docs now list NFC I2C pins (**SDA 8, SCL 18, IRQ 17, address 0x24**) and boot-loop / PN532 troubleshooting.
+
 ## [1.0.2] — 2026-10-22
 
 ### Added

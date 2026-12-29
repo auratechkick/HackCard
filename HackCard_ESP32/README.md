@@ -45,7 +45,7 @@
 
 1. Install Arduino IDE 2.x + ESP32-S3 board support ([details](HackCard_ESP32/docs/ARDUINO_SETUP.md)).
 2. Edit [`HackCard_ESP32/config/user_config.h`](HackCard_ESP32/config/user_config.h) (name, AP password, **Lab PIN**).
-3. Open [`HackCard_ESP32/HackCard_ESP32.ino`](HackCard_ESP32/HackCard_ESP32.ino) and upload.
+3. Open [`HackCard_ESP32/HackCard_ESP32.ino`](HackCard_ESP32/HackCard_ESP32.ino). Tools: **ESP32S3 Dev Module**, **PSRAM = QSPI PSRAM**, custom partition table. Upload.
 4. Join the HackCard Wi-Fi (2.4 GHz) — credentials on Serial **@ 115200**.
 5. Browser → **`http://192.168.4.1/`**
 

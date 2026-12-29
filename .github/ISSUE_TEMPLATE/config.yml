@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: ESP32-S3 Arduino settings and NFC pins
+    url: https://github.com/auratechkick/HackCard/blob/main/HackCard_ESP32/HackCard_ESP32/docs/TROUBLESHOOTING.md
+    about: Use QSPI PSRAM. PN532 is I2C SDA 8, SCL 18, IRQ 17, address 0x24.
+  - name: ESP32 user guide
+    url: https://auratechkick.github.io/HackCard/esp32/
+    about: First flash, Lab Console, and pin mapping.

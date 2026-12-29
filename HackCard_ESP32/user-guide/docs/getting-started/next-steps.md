@@ -22,6 +22,7 @@ Full index on GitHub: [EXAMPLES.md](https://github.com/auratechkick/HackCard/blo
 | Docs hub | `HackCard_ESP32/docs/README.md` |
 | Lab Console detail | `HackCard_ESP32/docs/lab-console-user-guide.md` |
 | Storage / SD folders | `HackCard_ESP32/HackCard_ESP32/docs/STORAGE.md` |
+| Boot loop / NFC | [Troubleshooting](troubleshooting.md) |
 | Wi-Fi issues | `HackCard_ESP32/HackCard_ESP32/docs/WIFI_TROUBLESHOOTING.md` |
 | Custom firmware apps | `HackCard_ESP32/HackCard_ESP32/docs/CUSTOM_DEVELOPMENT.md` |
 | REST API | `HackCard_ESP32/docs/api-overview.md` |
@@ -59,6 +60,8 @@ To clear saved AP password, Lab PIN, profile, and lab files back to **`user_conf
 | Symptom | Check |
 |---------|--------|
 | No COM port | Data cable; driver; **USB CDC On Boot: Enabled** |
+| Boot loop after upload | **PSRAM → QSPI PSRAM** — [Troubleshooting](troubleshooting.md) |
+| PN532 not detected | Official firmware; SDA 8 / SCL 18 — [Troubleshooting](troubleshooting.md) |
 | Wi-Fi SSID missing | 2.4 GHz scan; read SSID from Serial banner |
 | Old UI after update | Reflash firmware — UI is embedded, not on SD |
 | HID does nothing | **USB-OTG TinyUSB**; cable to PC; text field focused |

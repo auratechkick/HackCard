@@ -9,7 +9,7 @@
 #define BOARD_MCU               "ESP32-S3FH4R2"
 #define FIRMWARE_VERSION        "1.0.2"
 #define FLASH_SIZE_MB           4
-#define PSRAM_SIZE_MB           2
+#define PSRAM_SIZE_MB           2       // QSPI PSRAM — Arduino Tools: QSPI PSRAM
 
 // ── Button (BOOT only — RESET is hardware) ───────────
 #define PIN_BOOT                0

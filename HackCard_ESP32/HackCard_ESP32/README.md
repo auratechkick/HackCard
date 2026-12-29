@@ -35,12 +35,12 @@ HackCard-ESP32/
 2. Install libraries: **Adafruit NeoPixel**, **ArduinoJson**, **Adafruit PN532**, **Adafruit BusIO**  
 3. Edit `config/user_config.h` (name, AP password, lab PIN)  
 4. Open `HackCard_ESP32.ino`  
-5. Tools: **ESP32S3 Dev Module**, **USB CDC On Boot = Enabled**, **USB Mode = USB-OTG (TinyUSB)**, custom `partitions.csv`  
+5. Tools: **ESP32S3 Dev Module**, **USB CDC On Boot = Enabled**, **USB Mode = USB-OTG (TinyUSB)**, **Flash 4MB**, **PSRAM = QSPI PSRAM**, custom `partitions.csv`  
 6. Upload → join AP `HackCard-Setup` / `hackcard2026` → open http://192.168.4.1  
 
 **Lab Console:** Run `scripts/sync-web-ui.ps1` (from repo root, edits `../hackcard-web-ui/www`), then upload firmware. UI is **embedded** — works without SD. Optional **Sketch Data Upload** of `data/www/` to override UI on LittleFS.
 
-Full steps: [Arduino Setup](docs/ARDUINO_SETUP.md) · [Backer Guide](docs/BACKER_GUIDE.md) · [Storage](docs/STORAGE.md) · [Serial & logging](docs/SERIAL_AND_LOGGING.md) · [Release notes](RELEASE.md)
+Full steps: [Arduino Setup](docs/ARDUINO_SETUP.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Backer Guide](docs/BACKER_GUIDE.md) · [Storage](docs/STORAGE.md) · [Serial & logging](docs/SERIAL_AND_LOGGING.md) · [Release notes](RELEASE.md)
 
 ---
 

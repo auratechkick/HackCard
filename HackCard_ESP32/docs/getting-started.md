@@ -21,7 +21,8 @@ You do **not** need a microSD card for the dashboard — the UI is embedded in f
    Add Espressif ESP32 URL (see [Arduino setup](../HackCard_ESP32/docs/ARDUINO_SETUP.md)), then install **esp32** in Board Manager.
 3. **Libraries** (Library Manager): Adafruit NeoPixel, ArduinoJson, Adafruit PN532, Adafruit BusIO.
 
-Full board settings table: [ARDUINO_SETUP.md](../HackCard_ESP32/docs/ARDUINO_SETUP.md).
+Full board settings table: [ARDUINO_SETUP.md](../HackCard_ESP32/docs/ARDUINO_SETUP.md).  
+Required PSRAM setting: **QSPI PSRAM**. NFC pins: SDA **8**, SCL **18**, IRQ **17**, address **0x24**.
 
 ---
 
@@ -42,10 +43,12 @@ Save the file.
 ## Step 3 — Flash firmware
 
 1. Open **`HackCard_ESP32/HackCard_ESP32.ino`** in Arduino IDE.
-2. **Tools** (minimum):
+2. **Tools**:
    - Board: **ESP32S3 Dev Module**
    - **USB CDC On Boot: Enabled**
    - **USB Mode: USB-OTG (TinyUSB)** (needed for USB HID lab)
+   - **Flash Size: 4MB (32Mb)**
+   - **PSRAM: QSPI PSRAM**
    - **Partition Scheme:** custom / Huge APP — use project `partitions.csv`
 3. Select the correct **COM port**, click **Upload**.
 4. Open **Serial Monitor @ 115200** — you should see SSID, password, and `http://192.168.4.1/`.
@@ -84,6 +87,7 @@ To clear a saved AP password, lab PIN, and profile back to this file, upload **F
 | Learn one hardware feature in isolation | [EXAMPLES.md](../HackCard_ESP32/library/HackCard/EXAMPLES.md) |
 | Build your own app | [CUSTOM_DEVELOPMENT.md](../HackCard_ESP32/docs/CUSTOM_DEVELOPMENT.md) |
 | Fix Wi-Fi visibility | [WIFI_TROUBLESHOOTING.md](../HackCard_ESP32/docs/WIFI_TROUBLESHOOTING.md) |
+| Boot loop or PN532 not detected | [TROUBLESHOOTING.md](../HackCard_ESP32/docs/TROUBLESHOOTING.md) |
 
 ---
 
@@ -92,6 +96,8 @@ To clear a saved AP password, lab PIN, and profile back to this file, upload **F
 | Symptom | Check |
 |---------|--------|
 | No COM port | USB cable data-capable; driver; **USB CDC On Boot** |
+| Boot loop after upload | **PSRAM: QSPI PSRAM** — [TROUBLESHOOTING.md](../HackCard_ESP32/docs/TROUBLESHOOTING.md) |
+| PN532 not detected | Official firmware; SDA 8 / SCL 18 — [TROUBLESHOOTING.md](../HackCard_ESP32/docs/TROUBLESHOOTING.md) |
 | Cannot see Wi-Fi | 2.4 GHz scan; SSID from Serial boot banner |
 | Old dashboard after update | Reflash firmware (UI is embedded, not from SD) |
 | HID lab does nothing | **USB-OTG TinyUSB**; plug into PC; focus a text field |

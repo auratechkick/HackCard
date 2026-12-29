@@ -22,6 +22,7 @@ Welcome. Pick a path below — from first power-on to firmware and API developme
 | Lab Console pages, PIN, mobile UI | [lab-console-user-guide.md](lab-console-user-guide.md) |
 | Backer tips (profile, button, AP) | [BACKER_GUIDE.md](../HackCard_ESP32/docs/BACKER_GUIDE.md) |
 | Flash vs SD storage | [STORAGE.md](../HackCard_ESP32/docs/STORAGE.md) |
+| Boot loop / PN532 not detected | [TROUBLESHOOTING.md](../HackCard_ESP32/docs/TROUBLESHOOTING.md) |
 | Wi-Fi not visible / 5 GHz phones | [WIFI_TROUBLESHOOTING.md](../HackCard_ESP32/docs/WIFI_TROUBLESHOOTING.md) |
 | Pin map & peripherals | [hardware.md](hardware.md) |
 | PCB 3D model (STEP) | [../../hardware/HackCard_ESP32/HackCard_ESP32.step](../../hardware/HackCard_ESP32/HackCard_ESP32.step) · [hardware folder](../../hardware/README.md) |

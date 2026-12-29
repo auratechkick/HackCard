@@ -3,7 +3,32 @@
 Quick reference after you flash firmware **1.0.2**.
 
 **New owner?** Start with the full walkthrough: [Getting started](../../docs/getting-started.md)  
-**Web UI tour:** [Lab Console user guide](../../docs/lab-console-user-guide.md)
+**Web UI tour:** [Lab Console user guide](../../docs/lab-console-user-guide.md)  
+**Boot loop or NFC not detected?** [TROUBLESHOOTING.md](TROUBLESHOOTING.md)
+
+## Arduino settings (required)
+
+| Setting | Value |
+|---------|--------|
+| Board | ESP32S3 Dev Module |
+| USB CDC On Boot | Enabled |
+| USB Mode | USB-OTG (TinyUSB) |
+| Flash Size | 4MB (32Mb) |
+| PSRAM | **QSPI PSRAM** |
+| Partition Scheme | Custom partition table |
+
+HackCard uses ESP32-S3FH4R2 with **2 MB QSPI PSRAM**. Select **QSPI PSRAM** in Arduino Tools.
+
+## NFC pins (already in firmware)
+
+| Signal | Value |
+|--------|--------|
+| SDA | GPIO 8 |
+| SCL | GPIO 18 |
+| IRQ | GPIO 17 |
+| Address | 0x24 |
+
+Healthy Serial line at 115200 baud: `[nfc] Ready — PN532 ...`
 
 ---
 
@@ -85,4 +110,5 @@ Index: [EXAMPLES.md](../library/HackCard/EXAMPLES.md).
 | Topic | Document |
 |-------|----------|
 | Arduino board settings | [ARDUINO_SETUP.md](ARDUINO_SETUP.md) |
+| Boot loop / PN532 not detected | [TROUBLESHOOTING.md](TROUBLESHOOTING.md) |
 | All documentation | [docs/README.md](../../docs/README.md) |

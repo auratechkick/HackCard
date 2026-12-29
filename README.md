@@ -113,7 +113,7 @@ Console tour: [Lab Console user guide](HackCard_ESP32/docs/lab-console-user-guid
 
 1. Install **Arduino IDE 2.x** + **esp32** board support → [Arduino setup](HackCard_ESP32/HackCard_ESP32/docs/ARDUINO_SETUP.md).
 2. Edit [`user_config.h`](HackCard_ESP32/HackCard_ESP32/config/user_config.h) (name, AP password, **Lab PIN**).
-3. Open [`HackCard_ESP32.ino`](HackCard_ESP32/HackCard_ESP32/HackCard_ESP32.ino) → board **ESP32S3 Dev Module**, **USB CDC On Boot**, **USB-OTG (TinyUSB)** → upload.
+3. Open [`HackCard_ESP32.ino`](HackCard_ESP32/HackCard_ESP32/HackCard_ESP32.ino) → board **ESP32S3 Dev Module**, **USB CDC On Boot**, **USB-OTG (TinyUSB)**, **Flash 4MB**, **PSRAM QSPI PSRAM** → upload.
 4. Join the HackCard Wi-Fi (Serial **115200** prints SSID/password) → open **`http://192.168.4.1/`**.
 
 First-time walkthrough: [Getting started](HackCard_ESP32/docs/getting-started.md) · Console tour: [Lab Console user guide](HackCard_ESP32/docs/lab-console-user-guide.md).

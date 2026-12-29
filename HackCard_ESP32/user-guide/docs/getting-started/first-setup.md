@@ -66,19 +66,29 @@ HackCard_ESP32/HackCard_ESP32/HackCard_ESP32.ino
 
 ## Step 6 — Board settings (before first upload)
 
-In **Tools**, set at minimum:
+HackCard ESP32-S3 is **ESP32-S3FH4R2**: 4 MB Quad flash and 2 MB **QSPI** PSRAM.
+
+In **Tools**, set:
 
 | Setting | Value |
 |---------|--------|
 | Board | **ESP32S3 Dev Module** |
 | USB CDC On Boot | **Enabled** |
 | USB Mode | **USB-OTG (TinyUSB)** — required for HID lab |
+| CPU Frequency | 240MHz |
+| Flash Mode | QIO 80MHz |
 | Flash Size | **4MB (32Mb)** |
-| PSRAM | **OPI PSRAM** |
+| PSRAM | **QSPI PSRAM** |
 | Partition Scheme | **Custom partition table** (uses sketch `partitions.csv`) |
 | Upload Speed | 921600 (or lower if upload is unstable) |
 
-Full table: [ARDUINO_SETUP.md](https://github.com/auratechkick/HackCard/blob/main/HackCard_ESP32/HackCard_ESP32/docs/ARDUINO_SETUP.md).
+!!! warning "Use QSPI PSRAM"
+    **OPI PSRAM** is the wrong type for this chip and commonly causes a boot loop after upload.
+
+NFC is already wired in firmware: SDA **GPIO 8**, SCL **GPIO 18**, IRQ **GPIO 17**, address **0x24**. You do not need to hunt I2C pins.
+
+Full table: [ARDUINO_SETUP.md](https://github.com/auratechkick/HackCard/blob/main/HackCard_ESP32/HackCard_ESP32/docs/ARDUINO_SETUP.md).  
+If boot or NFC fails: [Troubleshooting](troubleshooting.md).
 
 ---
 

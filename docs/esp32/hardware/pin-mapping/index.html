@@ -13,7 +13,7 @@
         <link rel="canonical" href="https://auratechkick.github.io/HackCard/esp32/hardware/pin-mapping/">
       
       
-        <link rel="prev" href="../../getting-started/next-steps/">
+        <link rel="prev" href="../../getting-started/troubleshooting/">
       
       
         <link rel="next" href="../../resources/authorized-use/">
@@ -616,6 +616,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting-started/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1006,7 +1034,8 @@
 
 <h1 id="pin-mapping-esp32-s3">Pin mapping (ESP32-S3)<a class="headerlink" href="#pin-mapping-esp32-s3" title="Permanent link">&para;</a></h1>
 <p>Authoritative source in firmware: <a href="https://github.com/auratechkick/HackCard/blob/main/HackCard_ESP32/HackCard_ESP32/config/board_config.h"><code>HackCard_ESP32/config/board_config.h</code></a> and library <a href="https://github.com/auratechkick/HackCard/blob/main/HackCard_ESP32/HackCard_ESP32/library/HackCard/src/HackCard_Pins.h"><code>HackCard_Pins.h</code></a>.</p>
-<p>Board: <strong>HackCard ESP32-S3</strong> · MCU <strong>ESP32-S3FH4R2</strong> · <strong>4 MB</strong> flash · <strong>2 MB</strong> OPI PSRAM.</p>
+<p>Board: <strong>HackCard ESP32-S3</strong> · MCU <strong>ESP32-S3FH4R2</strong> · <strong>4 MB</strong> Quad flash · <strong>2 MB</strong> QSPI PSRAM.</p>
+<p>Arduino IDE: <strong>Tools → PSRAM → QSPI PSRAM</strong>. Official firmware already uses the NFC pins below — you do not need to probe the board.</p>
 <hr />
 <h2 id="gpio-and-buses">GPIO and buses<a class="headerlink" href="#gpio-and-buses" title="Permanent link">&para;</a></h2>
 <table>
@@ -1041,12 +1070,12 @@
 <tr>
 <td><strong>PN532 SDA</strong></td>
 <td>GPIO <strong>8</strong></td>
-<td>I2C</td>
+<td>I2C — already set in firmware</td>
 </tr>
 <tr>
 <td><strong>PN532 SCL</strong></td>
 <td>GPIO <strong>18</strong></td>
-<td>I2C</td>
+<td>I2C — already set in firmware</td>
 </tr>
 <tr>
 <td><strong>PN532 IRQ</strong></td>
@@ -1157,7 +1186,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../../getting-started/next-steps/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Next steps">
+          <a href="../../getting-started/troubleshooting/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Troubleshooting">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1167,7 +1196,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Next steps
+                Troubleshooting
               </div>
             </div>
           </a>

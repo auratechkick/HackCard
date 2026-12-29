@@ -1,6 +1,8 @@
 # Hardware reference
 
-Board: **HackCard ESP32-S3** (ESP32-S3FH4R2) — see [`board_config.h`](../HackCard_ESP32/config/board_config.h) for authoritative pins.
+Board: **HackCard ESP32-S3** (ESP32-S3FH4R2, 4 MB Quad flash, 2 MB QSPI PSRAM) — see [`board_config.h`](../HackCard_ESP32/config/board_config.h) for authoritative pins.
+
+Arduino IDE: **Tools → PSRAM → QSPI PSRAM**. NFC pins below are already used by official firmware.
 
 | Function | GPIO / bus | Notes |
 |----------|------------|--------|

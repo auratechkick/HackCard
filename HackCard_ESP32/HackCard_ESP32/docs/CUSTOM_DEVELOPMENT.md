@@ -25,7 +25,7 @@ Each example `.ino` begins with a **release 1.0.0** comment block (feature, full
 
 1. Copy `library/HackCard` to `Documents/Arduino/libraries/HackCard`  
    **or** open examples directly from this repo folder.
-2. Board: **ESP32S3 Dev Module**, **USB CDC On Boot = Enabled**.
+2. Board: **ESP32S3 Dev Module**, **USB CDC On Boot = Enabled**, **Flash 4MB**, **PSRAM = QSPI PSRAM**.
 3. For HID examples: **USB Mode = USB-OTG (TinyUSB)**.
 4. Libraries: Adafruit NeoPixel, PN532, BusIO (see `library.properties`).
 
